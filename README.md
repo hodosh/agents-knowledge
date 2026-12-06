@@ -37,4 +37,6 @@ Read the [worked example](examples/ingest.md) for a source, the resulting record
 
 Inspired by Andrej Karpathy’s [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f), which describes an agent maintaining an interlinked wiki from source material. This skill applies the pattern to project records and knowledge that spans projects.
 
+The handoff guidance draws on [Cline Memory Bank](https://docs.cline.bot/best-practices/memory-bank). The shared wiki guidance draws on [ToolboxMD’s project-first workflow](https://github.com/toolboxmd/karpathy-wiki#what-it-does).
+
 [Apache License 2.0](LICENSE)

@@ -45,6 +45,8 @@ Use a short dated entry for each decision or working rule. Keep accepted status,
 
 Use a checkbox for each task (`- [ ]` open, `- [x]` completed). Include its source when available and add the completion date when moving it to Done. In `TASKS.md`, list only open tasks, grouped by project, and link back to the project READMEs. Update the aggregate from the project records so closed tasks drop out and unaffected projects stay represented.
 
+For a handoff, add short notes under the existing task. Use **Verified** for the most recent checked result, **Blocked by** when a dependency prevents progress, and **Next** for the concrete action. Include the available fields and update them in place as work progresses.
+
 Store approved local notes and exports in `sources/`. Name files `YYYY-MM-DD-short-title.md` when the source date is known. Link each item from Sources. Keep chat exports in the existing `chats/` folder if the base already uses one.
 
 ## Wiki and log
