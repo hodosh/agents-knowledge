@@ -38,10 +38,22 @@ Initialize the root README with a Projects heading, `TASKS.md` with an Open task
 
 ## Artifacts
 
+## Access
+
 ## Sources
 ```
 
 Use a short dated entry for each decision or working rule. Keep accepted status, the reason, and the source on the same entry. Mark previous decisions as superseded when you record their replacements.
+
+Use `## Access` (optional, when a project uses external credentials) to record **pointers, never secret values** — where each credential lives (env var, secret manager, or local file path) and how to rotate it:
+
+```markdown
+## Access
+
+| System | Where the credential lives | How to rotate |
+|---|---|---|
+| Staging API | `STAGING_API_KEY` in local secret store | Reissue in admin UI and revoke old key |
+```
 
 Use a checkbox for each task (`- [ ]` open, `- [x]` completed). Include its source when available and add the completion date when moving it to Done. In `TASKS.md`, list only open tasks, grouped by project, and link back to the project READMEs. Update the aggregate from the project records so closed tasks drop out and unaffected projects stay represented.
 
@@ -54,3 +66,17 @@ Store approved local notes and exports in `sources/`. Name files `YYYY-MM-DD-sho
 Give each wiki page a title, a synthesis, and a Sources section with Markdown links to the project records or evidence. Record the most recent substantive update date and link related pages where useful. Use `entities/` for named systems, people, or organizations, `concepts/` for ideas and patterns, and `reference/` for reusable factual guides.
 
 List every wiki page in `_wiki/index.md` with a short description. In `log.md`, add a dated entry naming the maintenance action, source, and affected project or pages. Write one entry per completed operation that changed the base.
+
+## Git hygiene
+
+If the knowledge base is stored in Git (especially with automated commits), add a `.gitignore` to keep binaries, database dumps, and temporary files out of history:
+
+```gitignore
+.tools/
+*.tar
+*.tar.gz
+*.zip
+*.sqlite
+*.db
+*.tmp
+```
